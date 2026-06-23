@@ -1,0 +1,24 @@
+# ── clasp 인증 정보 (절대 커밋 금지!) ──────────────────────────
+# clasp login 으로 생성되는 OAuth 토큰. 유출 시 계정 접근 위험.
+.clasprc.json
+
+# ── 로컬 clasp 프로젝트 설정 ───────────────────────────────────
+# scriptId 는 비밀은 아니지만, 사람마다/환경마다 다를 수 있어
+# .clasp.json.example 를 복사해서 각자 .clasp.json 을 만들도록 합니다.
+.clasp.json
+
+# ── Node / npm ─────────────────────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-error.log*
+package-lock.json.bak
+
+# ── 에디터 / OS ────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# ── 로그 ───────────────────────────────────────────────────────
+*.log
